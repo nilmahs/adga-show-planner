@@ -1299,5 +1299,17 @@
     "lon": null,
     "query": "HOUSTON, TEXAS, USA",
     "source": "geocoding failed"
+  },
+  "valley center|california": {
+    "lat": null,
+    "lon": null,
+    "query": "VALLEY CENTER, CALIFORNIA, USA",
+    "source": "geocoding failed"
+  },
+  "century|florida": {
+    "lat": null,
+    "lon": null,
+    "query": "CENTURY, FLORIDA, USA",
+    "source": "geocoding failed"
   }
 }
