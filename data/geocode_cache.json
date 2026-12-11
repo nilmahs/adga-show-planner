@@ -1289,27 +1289,27 @@
     "source": "OpenStreetMap Nominatim"
   },
   "denison|texas": {
-    "lat": null,
-    "lon": null,
+    "lat": 33.7668469,
+    "lon": -96.5812044,
     "query": "DENISON, TEXAS, USA",
-    "source": "geocoding failed"
+    "source": "U.S. Census TIGERweb (approximate city location)"
   },
   "houston|texas": {
-    "lat": null,
-    "lon": null,
+    "lat": 29.7859623,
+    "lon": -95.388661,
     "query": "HOUSTON, TEXAS, USA",
-    "source": "geocoding failed"
+    "source": "U.S. Census TIGERweb (approximate city location)"
   },
   "valley center|california": {
-    "lat": null,
-    "lon": null,
+    "lat": 33.2329953,
+    "lon": -117.0157644,
     "query": "VALLEY CENTER, CALIFORNIA, USA",
-    "source": "geocoding failed"
+    "source": "U.S. Census TIGERweb (approximate city location)"
   },
   "century|florida": {
-    "lat": null,
-    "lon": null,
+    "lat": 30.9765194,
+    "lon": -87.2629471,
     "query": "CENTURY, FLORIDA, USA",
-    "source": "geocoding failed"
+    "source": "U.S. Census TIGERweb (approximate city location)"
   }
 }
